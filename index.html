@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Calculator app</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="query.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="calculator">
+        <div class="calculatorApp">
+          <div class="calc">
+            <ul>
+              <li class="theme">1</li>
+              <li class="theme">2</li>
+              <li class="theme">3</li>
+            </ul>
+            <div class="calc-header">
+              <p class="calc-name">calc</p>
+              <div class="theme-section">
+                <p class="theme-name">THEME</p>
+                <div class="theme-toggle-mode">
+                  <button class="theme-btn">
+                    <div class="toggleBtn"></div>
+                    <div class="toggleBtn"></div>
+                    <div class="toggleBtn"></div>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- <div class="calc-input"> -->
+          <input type="text" id="calc-display" readonly />
+          <!-- </div> -->
+          <div class="btns">
+            <button name="seven" class="number">7</button>
+            <button name="eight" class="number">8</button>
+            <button name="nine" class="number">9</button>
+            <button name="delete" class="delete">DEL</button>
+            <button name="four" class="number">4</button>
+            <button name="five" class="number">5</button>
+            <button name="six" class="number">6</button>
+            <button name="plus" class="operator" id="plus">+</button>
+            <button name="one" class="number">1</button>
+            <button name="two" class="number">2</button>
+            <button name="three" class="number">3</button>
+            <button name="minus" class="operator" id="minus">-</button>
+            <button name="dot" class="dot">.</button>
+            <button name="zero" class="number">0</button>
+            <button name="divide" class="operator" id="divide">/</button>
+            <button name="multiply" class="operator" id="times">x</button>
+            <button name="reset" class="reset">RESET</button>
+            <button name="equalTo" class="equalTo">=</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+          >Frontend Mentor</a
+        >. Coded by <a href="#">JUDEXIFY</a>.
+      </div>
+    </footer>
+  </body>
+</html>
